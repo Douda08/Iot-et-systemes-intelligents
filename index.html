@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>StudyBot - Assistant Étudiant</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="chat-container">
+<div class="chat-header">
+<div class="header-content">
+<div class="bot-avatar">
+<i class="fas fa-graduation-cap"></i>
+</div>
+<div class="header-info">
+<h1>StudyBot</h1>
+<p>Ton assistant étudiant personnel</p>
+</div>
+</div>
+<button class="reset-btn" id="resetBtn">
+<i class="fas fa-sync-alt"></i>
+</button>
+</div>
+
+<div class="chat-messages" id="chatMessages">
+<div class="message bot-message">
+<div class="message-avatar">
+<i class="fas fa-robot"></i>
+</div>
+<div class="message-content">
+<p>Salut ! 👋 Je suis StudyBot, ton assistant étudiant. Je peux t'aider avec :</p>
+<ul class="quick-actions">
+<li>📚 Organisation des révisions</li>
+<li>✏️ Conseils pour les examens</li>
+<li>⏰ Gestion du temps</li>
+<li>💡 Motivation et astuces</li>
+</ul>
+<p>Comment puis-je t'aider aujourd'hui ?</p>
+</div>
+</div>
+</div>
+
+<div class="chat-input-container">
+<div class="input-wrapper">
+<textarea 
+id="userInput" 
+placeholder="Écris ton message ici..." 
+rows="1"
+maxlength="500"
+></textarea>
+<button id="sendBtn" class="send-btn">
+<i class="fas fa-paper-plane"></i>
+</button>
+</div>
+<div class="input-footer">
+<span class="char-count">0/500</span>
+<span class="typing-indicator" id="typingIndicator">
+<i class="fas fa-ellipsis-h"></i> StudyBot écrit...
+</span>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
